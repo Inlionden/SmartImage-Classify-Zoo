@@ -11,3 +11,5 @@ A large dataset of images of dogs and cats for binary classification.
 
 ## License
 Please refer to the Kaggle competition page for specific license terms. Generally for educational use.
+
+# auto-commit
